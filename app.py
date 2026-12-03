@@ -151,6 +151,7 @@ else:
                 st.write("❌ Do not share bank details.")
                 st.write("👨‍👩‍👧 Ask a trusted family member.")
                 st.write("ശ്രദ്ധിക്കുക! ഇത് ഒരു തട്ടിപ്പ് സന്ദേശമായിരിക്കാം.")
+                st.write("OTP പങ്കുവയ്ക്കുകയോ സംശയമുള്ള ലിങ്കുകളിൽ ക്ലിക്ക് ചെയ്യുകയോ ചെയ്യരുത്.")
             else:
                 st.warning("No obvious scam detected.")
                 st.write("Always verify the sender.")
